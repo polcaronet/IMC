@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Web",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "chrome"]
+    },
+    {
+      "name": "Flutter Android Físico",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "R9QN30A9BBW"]
+    },
+    {
+      "name": "Flutter Android Emulador",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "emulator-5554"]
+    }
+  ]
+}
